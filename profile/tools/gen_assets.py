@@ -62,7 +62,9 @@ LOGO_W, LOGO_H = 580, round(580 * 362 / 1385)
 def hero(P):
     random.seed(11)
     W, H = 1200, 400; cx, cy, R = 960, 200, 150
-    phrases = ["produtos de verdade em 48 horas", "dados abertos · código aberto · demo no ar", "IA que mostra a fonte e sabe dizer \"não sei\""]
+    phrases = ["produtos de verdade em 48 horas", "dados abertos · código aberto · demo no ar"]
+    cycle = 4 * len(phrases)  # 4 s por frase: 1,8 s digitando, pausa até 3,6 s, some
+    kt = f"0;{1.8/cycle:.4f};{3.6/cycle:.4f};{3.6/cycle + 0.001:.4f};1"
     parts = []
     for _ in range(26):
         x, y = random.randint(20, 1180), random.randint(20, 380); r, d = random.choice([1, 1, 1.5, 2]), random.uniform(2.5, 6)
@@ -71,9 +73,9 @@ def hero(P):
     clips, texts = [], []
     for i, ph in enumerate(phrases):
         beg, w = i*4, int(len(ph)*11.6) + 6
-        clips.append(f'<clipPath id="tc{i}"><rect x="112" y="310" width="0" height="34"><animate attributeName="width" values="0;{w};{w};0;0" keyTimes="0;0.15;0.30;0.301;1" dur="12s" begin="{beg}s" repeatCount="indefinite"/></rect></clipPath>')
+        clips.append(f'<clipPath id="tc{i}"><rect x="112" y="310" width="0" height="34"><animate attributeName="width" values="0;{w};{w};0;0" keyTimes="{kt}" dur="{cycle}s" begin="{beg}s" repeatCount="indefinite"/></rect></clipPath>')
         texts.append(f'<g clip-path="url(#tc{i})"><text x="112" y="334" font-family="{MONO}" font-size="19" fill="{P["text"]}">{esc(ph)}</text></g>'
-                     f'<rect x="112" y="316" width="10" height="22" fill="{P["cyan"]}" opacity="0"><animate attributeName="x" values="112;{112+w};{112+w};112;112" keyTimes="0;0.15;0.30;0.301;1" dur="12s" begin="{beg}s" repeatCount="indefinite"/>'
+                     f'<rect x="112" y="316" width="10" height="22" fill="{P["cyan"]}" opacity="0"><animate attributeName="x" values="112;{112+w};{112+w};112;112" keyTimes="{kt}" dur="{cycle}s" begin="{beg}s" repeatCount="indefinite"/>'
                      f'<animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.51;1" dur="1s" begin="{beg}s" end="{beg+3.6}s" repeatCount="4"/></rect>')
     svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="Nexxus: {SLOGAN.capitalize()}. {CITY}">
 <defs>
