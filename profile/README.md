@@ -18,11 +18,13 @@ O Nexxus é um time de quatro pessoas. Participamos de hackathons nacionais e in
 |---|---|---|---|
 | [Nexxus](https://github.com/Nexxus-Hackathon/Hackathon-Nasa-apps-challenge-2026) | NASA Space Apps Challenge 2026 | Mostra mudanças na superfície da Terra a partir de dados de radar do satélite NISAR, num globo interativo | [nexxus.earth](https://nexxus.earth) |
 | [Compliance Chat](https://github.com/Nexxus-Hackathon/Hacklab-Glina-chatbot) | Hacklab Glina 2026 | Chatbot que responde dúvidas sobre regulamento, taxas e KYC citando o trecho exato do documento | [lina.nexxus.earth](https://lina.nexxus.earth) |
+| [MatchHelp](https://github.com/Nexxus-Hackathon/hackaton-unasp-2026) | Hackathon IA Descomplicada, UNASP + IBM 2026 | API que conecta instituições em situação de crise a voluntários qualificados, a partir de relatos em linguagem natural | - |
 
 ## Tecnologias
 
 - **Front-end:** React, TypeScript e Vite
 - **Back-end:** NestJS (Node.js) e Python com FastAPI
+- **IA:** IBM watsonx, Google Gemini e modelos de linguagem via API
 - **Dados:** PostgreSQL
 - **Infraestrutura:** Docker Compose, nginx e Caddy
 
