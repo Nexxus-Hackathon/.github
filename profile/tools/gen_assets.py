@@ -62,9 +62,10 @@ LOGO_W, LOGO_H = 580, round(580 * 362 / 1385)
 def hero(P):
     random.seed(11)
     W, H = 1200, 400; cx, cy, R = 960, 200, 150
-    phrases = ["produtos de verdade em 48 horas", "dados abertos · código aberto · demo no ar"]
-    cycle = 4 * len(phrases)  # 4 s por frase: 1,8 s digitando, pausa até 3,6 s, some
-    kt = f"0;{1.8/cycle:.4f};{3.6/cycle:.4f};{3.6/cycle + 0.001:.4f};1"
+    phrases = ["dados abertos · código aberto · demo no ar"]
+    t_type, t_hold, t_erase, t_gap = 1.8, 5.0, 0.8, 0.6  # digita, segura, apaga, pausa
+    slot = t_type + t_hold + t_erase + t_gap; cycle = slot * len(phrases)
+    kt = f"0;{t_type/cycle:.4f};{(t_type+t_hold)/cycle:.4f};{(t_type+t_hold+t_erase)/cycle:.4f};1"
     parts = []
     for _ in range(26):
         x, y = random.randint(20, 1180), random.randint(20, 380); r, d = random.choice([1, 1, 1.5, 2]), random.uniform(2.5, 6)
@@ -72,11 +73,11 @@ def hero(P):
         parts.append(f'<circle cx="{x}" cy="{y}" r="{r}" fill="{col}" opacity="0.3"><animate attributeName="opacity" values="{P["partOp"]}" dur="{d:.1f}s" begin="{random.uniform(0,3):.1f}s" repeatCount="indefinite"/><animate attributeName="cy" values="{y};{y-10};{y}" dur="{d*1.7:.1f}s" repeatCount="indefinite"/></circle>')
     clips, texts = [], []
     for i, ph in enumerate(phrases):
-        beg, w = i*4, int(len(ph)*11.6) + 6
+        beg, w = i*slot, int(len(ph)*11.6) + 6
         clips.append(f'<clipPath id="tc{i}"><rect x="112" y="310" width="0" height="34"><animate attributeName="width" values="0;{w};{w};0;0" keyTimes="{kt}" dur="{cycle}s" begin="{beg}s" repeatCount="indefinite"/></rect></clipPath>')
         texts.append(f'<g clip-path="url(#tc{i})"><text x="112" y="334" font-family="{MONO}" font-size="19" fill="{P["text"]}">{esc(ph)}</text></g>'
                      f'<rect x="112" y="316" width="10" height="22" fill="{P["cyan"]}" opacity="0"><animate attributeName="x" values="112;{112+w};{112+w};112;112" keyTimes="{kt}" dur="{cycle}s" begin="{beg}s" repeatCount="indefinite"/>'
-                     f'<animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.51;1" dur="1s" begin="{beg}s" end="{beg+3.6}s" repeatCount="4"/></rect>')
+                     f'<animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.51;1" dur="1s" repeatCount="indefinite"/></rect>')
     svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="Nexxus: {SLOGAN.capitalize()}. {CITY}">
 <defs>
 <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="{P["heroTop"]}"/><stop offset="0.55" stop-color="{P["heroMid"]}"/><stop offset="1" stop-color="{P["heroBot"]}"/></linearGradient>
@@ -259,6 +260,19 @@ def member(base, name, ini, accent_key, idx, P):
 </svg>'''
     write(f"{base}{P['sfx']}.svg", svg)
 
+# ------------------------------------------------------------------ história do time (transparente)
+def story(P):
+    W, H = 1000, 108
+    svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="Aprender, conectar e construir. Somos quatro estudantes de Engenharia da Computação do UNASP, em {CITY}.">
+<defs>{flow_gradient("sg", P, "5s")}
+<clipPath id="sclip"><rect x="0" y="0" width="0" height="70"><animate attributeName="width" values="0;{W}" dur="1.1s" begin="0.2s" fill="freeze"/></rect></clipPath></defs>
+<rect x="0" y="18" width="4" height="46" rx="2" fill="url(#sg)"/>
+<g clip-path="url(#sclip)"><text x="24" y="52" font-family="{SANS}" font-size="31" font-weight="800" letter-spacing="-0.5" fill="url(#sg)">Aprender, conectar e construir.</text></g>
+<g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.8s" begin="0.9s" fill="freeze"/>
+<text x="24" y="94" font-family="{SANS}" font-size="15" fill="{P["text"]}">Somos quatro estudantes de Engenharia da Computação do UNASP, em {esc(CITY)}.</text></g>
+</svg>'''
+    write(f"story{P['sfx']}.svg", svg)
+
 # ------------------------------------------------------------------ botões
 def button(base, label, accent_key, P):
     w = int(len(label)*8.2 + 74); H = 40; col = P[accent_key]
@@ -288,11 +302,11 @@ for P in THEMES.values():
     card("card-lina", "02", "HACKLAB GLINA 2026", "Compliance Chat", ["A Lina responde dúvidas sobre regulamento,", "taxas e KYC em português simples e mostra", "o trecho exato da fonte em cada resposta."], "lina.nexxus.earth", "LIVE", "chat", "violet", P)
     card("card-matchhelp", "03", "UNASP + IBM 2026", "MatchHelp", ["Conecta instituições em situação de crise", "a voluntários qualificados, a partir de um", "relato em linguagem natural. IBM watsonx."], "github.com/Nexxus-Hackathon", "CÓDIGO", "nodes", "pink", P)
     button("btn-site", "nexxus.earth", "cyan", P); button("btn-lina", "lina.nexxus.earth", "pink", P)
-    header("h-projetos", "01", "PROJETOS", "3 hackathons · 3 produtos", P)
-    header("h-stack", "02", "STACK", "o que a gente usa", P)
-    header("h-processo", "03", "COMO A GENTE TRABALHA", "quatro regras", P)
-    header("h-time", "04", "TIME E CONTATO", f"quatro pessoas · {CITY}", P)
+    header("h-time", "01", "TIME E CONTATO", f"quem somos · {CITY}", P)
+    header("h-projetos", "02", "PROJETOS", "3 hackathons · 3 produtos", P)
+    header("h-stack", "03", "STACK", "o que a gente usa", P)
+    header("h-processo", "04", "COMO A GENTE TRABALHA", "quatro regras", P)
     header("h-contato", "05", "CONTATO", "fala com a gente", P)
-    stack(P); principles(P); footer(P)
+    stack(P); principles(P); footer(P); story(P)
     for i, (base, name, ini, key) in enumerate([("team-gabriel", "Gabriel Yoshino", "GY", "cyan"), ("team-mateus", "Mateus Nunes", "MN", "violet"), ("team-vitor", "Vitor Parra", "VP", "pink"), ("team-lais", "Laís Melo", "LM", "green")]):
         member(base, name, ini, key, i, P)
