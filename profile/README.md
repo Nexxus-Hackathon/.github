@@ -1,51 +1,28 @@
-# Nexxus Hackathon
+<!-- Perfil público da organização: aparece em https://github.com/Nexxus-Hackathon -->
+<p align="center"><a href="https://nexxus.earth"><img src="https://raw.githubusercontent.com/Nexxus-Hackathon/.github/main/profile/assets/hero.svg" alt="Nexxus: time de hackathon de Hortolândia, SP" width="100%"></a></p>
 
-Organização no GitHub do **Nexxus**, time de Campinas, SP, que participa de hackathons e publica aqui o código dos seus projetos.
+<p align="center"><a href="https://nexxus.earth"><img src="https://raw.githubusercontent.com/Nexxus-Hackathon/.github/main/profile/assets/btn-site.svg" alt="nexxus.earth" height="40"></a>&nbsp;&nbsp;<a href="https://www.spaceappschallenge.org/2026/find-a-team/nexxus/?tab=project"><img src="https://raw.githubusercontent.com/Nexxus-Hackathon/.github/main/profile/assets/btn-spaceapps.svg" alt="Página do time no NASA Space Apps Challenge 2026" height="40"></a>&nbsp;&nbsp;<a href="https://lina.nexxus.earth"><img src="https://raw.githubusercontent.com/Nexxus-Hackathon/.github/main/profile/assets/btn-lina.svg" alt="lina.nexxus.earth" height="40"></a></p>
 
-## Sobre
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Nexxus-Hackathon/.github/main/profile/assets/h-projetos.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Nexxus-Hackathon/.github/main/profile/assets/h-projetos-light.svg"><img src="https://raw.githubusercontent.com/Nexxus-Hackathon/.github/main/profile/assets/h-projetos.svg" alt="01 / Projetos" width="100%"></picture></p>
 
-O Nexxus é um time de quatro pessoas. Participamos de hackathons nacionais e internacionais e, em cada um, entregamos um produto funcional, com demo pública e código aberto.
+<p align="center"><a href="https://github.com/Nexxus-Hackathon/Hackathon-Nasa-apps-challenge-2026"><img src="https://raw.githubusercontent.com/Nexxus-Hackathon/.github/main/profile/assets/card-nexxus.svg" alt="Nexxus, NASA Space Apps Challenge 2026: mudanças na superfície da Terra vistas pelo radar do satélite NISAR, num globo interativo. Demo em nexxus.earth" width="32%"></a> <a href="https://github.com/Nexxus-Hackathon/Hacklab-Glina-chatbot"><img src="https://raw.githubusercontent.com/Nexxus-Hackathon/.github/main/profile/assets/card-lina.svg" alt="Compliance Chat, Hacklab Glina 2026: a Lina responde dúvidas sobre regulamento, taxas e KYC citando o trecho exato da fonte. Demo em lina.nexxus.earth" width="32%"></a> <a href="https://github.com/Nexxus-Hackathon/hackaton-unasp-2026"><img src="https://raw.githubusercontent.com/Nexxus-Hackathon/.github/main/profile/assets/card-matchhelp.svg" alt="MatchHelp, Hackathon UNASP + IBM 2026: conecta instituições em situação de crise a voluntários qualificados a partir de um relato em linguagem natural" width="32%"></a></p>
 
-## O que fazemos
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Nexxus-Hackathon/.github/main/profile/assets/h-stack.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Nexxus-Hackathon/.github/main/profile/assets/h-stack-light.svg"><img src="https://raw.githubusercontent.com/Nexxus-Hackathon/.github/main/profile/assets/h-stack.svg" alt="02 / Stack" width="100%"></picture></p>
 
-- Aplicações web com dados abertos e inteligência artificial.
-- APIs e serviços que sustentam essas aplicações.
-- Documentação de cada projeto com instruções para rodar, testar e contribuir.
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Nexxus-Hackathon/.github/main/profile/assets/stack.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Nexxus-Hackathon/.github/main/profile/assets/stack-light.svg"><img src="https://raw.githubusercontent.com/Nexxus-Hackathon/.github/main/profile/assets/stack.svg" alt="TypeScript, React, Vite, NestJS, Node.js, Python, FastAPI, PostgreSQL, Docker, nginx, Caddy, IBM watsonx, Google Gemini e MapLibre GL" width="100%"></picture></p>
 
-## Projetos
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Nexxus-Hackathon/.github/main/profile/assets/h-processo.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Nexxus-Hackathon/.github/main/profile/assets/h-processo-light.svg"><img src="https://raw.githubusercontent.com/Nexxus-Hackathon/.github/main/profile/assets/h-processo.svg" alt="03 / Como a gente trabalha" width="100%"></picture></p>
 
-| Projeto | Evento | O que faz | Demo |
-|---|---|---|---|
-| [Nexxus](https://github.com/Nexxus-Hackathon/Hackathon-Nasa-apps-challenge-2026) | NASA Space Apps Challenge 2026 | Mostra mudanças na superfície da Terra a partir de dados de radar do satélite NISAR, num globo interativo | [nexxus.earth](https://nexxus.earth) |
-| [Compliance Chat](https://github.com/Nexxus-Hackathon/Hacklab-Glina-chatbot) | Hacklab Glina 2026 | Chatbot que responde dúvidas sobre regulamento, taxas e KYC citando o trecho exato do documento | [lina.nexxus.earth](https://lina.nexxus.earth) |
-| [MatchHelp](https://github.com/Nexxus-Hackathon/hackaton-unasp-2026) | Hackathon IA Descomplicada, UNASP + IBM 2026 | API que conecta instituições em situação de crise a voluntários qualificados, a partir de relatos em linguagem natural | - |
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Nexxus-Hackathon/.github/main/profile/assets/principios.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Nexxus-Hackathon/.github/main/profile/assets/principios-light.svg"><img src="https://raw.githubusercontent.com/Nexxus-Hackathon/.github/main/profile/assets/principios.svg" alt="Demo no ar: endereço público, sem login. Prova junto: fonte citada e testes no CI. Código aberto: MIT, com README que explica. IA declarada: dizemos onde e como usamos." width="100%"></picture></p>
 
-## Tecnologias
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Nexxus-Hackathon/.github/main/profile/assets/h-time.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Nexxus-Hackathon/.github/main/profile/assets/h-time-light.svg"><img src="https://raw.githubusercontent.com/Nexxus-Hackathon/.github/main/profile/assets/h-time.svg" alt="04 / Time" width="100%"></picture></p>
 
-- **Front-end:** React, TypeScript e Vite
-- **Back-end:** NestJS (Node.js) e Python com FastAPI
-- **IA:** IBM watsonx, Google Gemini e modelos de linguagem via API
-- **Dados:** PostgreSQL
-- **Infraestrutura:** Docker Compose, nginx e Caddy
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Nexxus-Hackathon/.github/main/profile/assets/team.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Nexxus-Hackathon/.github/main/profile/assets/team-light.svg"><img src="https://raw.githubusercontent.com/Nexxus-Hackathon/.github/main/profile/assets/team.svg" alt="Gabriel Yoshino, Mateus Nunes, Vitor Parra e Laís Melo" width="100%"></picture></p>
 
-## Time
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Nexxus-Hackathon/.github/main/profile/assets/h-contato.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Nexxus-Hackathon/.github/main/profile/assets/h-contato-light.svg"><img src="https://raw.githubusercontent.com/Nexxus-Hackathon/.github/main/profile/assets/h-contato.svg" alt="05 / Contato" width="100%"></picture></p>
 
-- Gabriel Yoshino
-- Mateus Nunes
-- Vitor Parra
-- Laís Melo
+<p align="center"><b>Quer contribuir?</b> Abra uma issue no repositório do projeto, faça um fork e envie um pull request.<br>Cada repositório tem um README com as instruções para rodar e testar.</p>
 
-## Como contribuir
+<p align="center"><a href="https://nexxus.earth">nexxus.earth</a> &nbsp;·&nbsp; <a href="https://www.spaceappschallenge.org/2026/find-a-team/nexxus/?tab=project">Space Apps 2026</a> &nbsp;·&nbsp; <a href="https://lina.nexxus.earth">lina.nexxus.earth</a> &nbsp;·&nbsp; <a href="https://github.com/Nexxus-Hackathon">github.com/Nexxus-Hackathon</a></p>
 
-1. Abra uma issue no repositório do projeto descrevendo a sugestão ou o problema.
-2. Faça um fork, crie uma branch e envie um pull request.
-3. Cada repositório tem um README com as instruções para rodar e testar o projeto.
-
-## Contato
-
-- Site: [nexxus.earth](https://nexxus.earth)
-- Página do time no Space Apps: [Nexxus](https://www.spaceappschallenge.org/2026/find-a-team/nexxus/?tab=project)
-
-## Licença
-
-Os projetos públicos desta organização são distribuídos sob a licença MIT, salvo indicação diferente no repositório.
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Nexxus-Hackathon/.github/main/profile/assets/footer.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Nexxus-Hackathon/.github/main/profile/assets/footer-light.svg"><img src="https://raw.githubusercontent.com/Nexxus-Hackathon/.github/main/profile/assets/footer.svg" alt="Feito em Hortolândia, SP. Código sob licença MIT." width="100%"></picture></p>

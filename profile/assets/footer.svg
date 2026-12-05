@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="64" viewBox="0 0 1000 64" role="img" aria-label="Feito em Hortolândia, SP. Código sob licença MIT.">
+<defs><linearGradient id="fg" x1="0" y1="0" x2="1" y2="0" spreadMethod="repeat"><stop offset="0.000" stop-color="#22d3ee"/><stop offset="0.250" stop-color="#8b5cf6"/><stop offset="0.500" stop-color="#ec4899"/><stop offset="0.750" stop-color="#8b5cf6"/><stop offset="1.000" stop-color="#22d3ee"/><animate attributeName="x1" values="0;1" dur="5s" repeatCount="indefinite"/><animate attributeName="x2" values="1;2" dur="5s" repeatCount="indefinite"/></linearGradient></defs>
+<rect x="0" y="0" width="1000" height="1" fill="url(#fg)"/>
+<text x="500.0" y="34" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="12" fill="#8b949e">// feito com café em Hortolândia, SP  ·  código sob licença MIT</text>
+<text x="496.0" y="56" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="12" fill="#22d3ee">nexxus.earth</text>
+<rect x="544.0" y="46" width="6" height="12" fill="#22d3ee"><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></rect>
+</svg>
