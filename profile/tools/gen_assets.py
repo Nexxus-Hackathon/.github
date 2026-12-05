@@ -289,7 +289,7 @@ for P in THEMES.values():
     header("h-projetos", "01", "PROJETOS", "3 hackathons · 3 produtos", P)
     header("h-stack", "02", "STACK", "o que a gente usa", P)
     header("h-processo", "03", "COMO A GENTE TRABALHA", "quatro regras", P)
-    header("h-time", "04", "TIME", f"quatro pessoas · {CITY}", P)
+    header("h-time", "04", "TIME E CONTATO", f"quatro pessoas · {CITY}", P)
     header("h-contato", "05", "CONTATO", "fala com a gente", P)
     stack(P); principles(P); footer(P)
     for i, (base, name, ini, key) in enumerate([("team-gabriel", "Gabriel Yoshino", "GY", "cyan"), ("team-mateus", "Mateus Nunes", "MN", "violet"), ("team-vitor", "Vitor Parra", "VP", "pink"), ("team-lais", "Laís Melo", "LM", "green")]):
